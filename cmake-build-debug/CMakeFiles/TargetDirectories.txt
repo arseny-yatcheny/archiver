@@ -1,0 +1,3 @@
+/home/arsenii/CLionProjects/archiver/cmake-build-debug/CMakeFiles/archiver.dir
+/home/arsenii/CLionProjects/archiver/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/arsenii/CLionProjects/archiver/cmake-build-debug/CMakeFiles/rebuild_cache.dir
